@@ -1,7 +1,9 @@
 <div align="center">
   <img src="assets/noir/hero.webp" width="100%" alt="EDER1002 — Software engineering student. AI agents, automation, open source and systems development. Editorial illustration." />
   <br />
+  <br />
   <a href="https://eder1002.github.io/My_Resume/">[ PORTFOLIO ]</a> &nbsp; <a href="https://github.com/EDER1002?tab=repositories">[ PROJECTS ]</a> &nbsp; <a href="https://github.com/EDER1002#contributions-calendar">[ ACTIVITY ]</a>
+  <br />
   <br />
   <img src="assets/noir/signal.svg" width="100%" alt="Precision. Intelligence. Execution." />
 </div>
@@ -35,6 +37,6 @@ I explore the intersection of artificial intelligence, software engineering, aut
 
 [![GitHub contribution calendar](assets/noir/activity.svg)](https://github.com/EDER1002#contributions-calendar)
 
-<sub>Statistics and calendar refresh weekly from GitHub's API. Visibility is determined by GitHub.</sub>
+<sub>Statistics and calendar refresh daily from GitHub's API. Visibility is determined by GitHub.</sub>
 
 <img src="assets/noir/footer.svg" width="100%" alt="EDER1002 — Design. Build. Automate. Improve." />
