@@ -18,6 +18,13 @@ I explore the intersection of artificial intelligence, software engineering, aut
 
 ## 02 / FEATURED PROJECTS
 
+<!-- pupitre-feature:start -->
+<a href="https://github.com/EDER1002/Pupitre"><img src="assets/noir/pupitre.webp" width="100%" alt="Pupitre — Linux productivity workspace with tasks, calendar, notes, AI and music; real application screenshot." /></a>
+
+<sub>Release candidate · Recovered and hardened desktop application · <a href="https://eder1002.github.io/pupitre-web/">Official website</a> · <a href="https://github.com/EDER1002/Pupitre">Source code</a></sub>
+<!-- pupitre-feature:end -->
+
+
 <table>
 <tr>
 <td width="50%"><a href="https://github.com/EDER1002/lot-map-opencode"><img src="assets/noir/lot-map.webp" width="100%" alt="Lot Map for OpenCode — TypeScript, MCP and terminal UI" /></a><br/><sub>An independent adaptation of Alexeyw's open-source project.</sub></td>
