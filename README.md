@@ -12,7 +12,7 @@
 
 I explore the intersection of artificial intelligence, software engineering, automation and human-computer interaction. I enjoy building experimental developer tools, terminal interfaces and open-source systems.
 
-`COLOMBIA` · `ARCH LINUX / HYPRLAND` · `AI AGENTS` · `OPEN SOURCE`
+`ARCH LINUX / HYPRLAND` · `AI AGENTS` · `OPEN SOURCE`
 
 [![Public GitHub statistics](assets/noir/stats.svg)](https://github.com/EDER1002?tab=repositories)
 
