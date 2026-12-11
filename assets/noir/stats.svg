@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="155" viewBox="0 0 1200 155" role="img" aria-labelledby="title">
-<title id="title">Public GitHub statistics: 21 public repositories, 4 followers, 1 following</title>
+<title id="title">Public GitHub statistics: 23 public repositories, 4 followers, 1 following</title>
 <rect width="1200" height="155" fill="#0e0e0f"/><g font-family="monospace">
 <rect x="24" y="19" width="10" height="10" fill="#a6242e"/><text x="46" y="30" font-size="17" fill="#ddd7ce">PUBLIC PROFILE / STATISTICS</text>
-<rect x="24" y="46" width="372" height="88" fill="none" stroke="#655154"/><text x="39" y="83" font-size="30" font-weight="bold" fill="#ddd7ce">21</text><text x="39" y="115" font-size="14" fill="#b7aaa5">PUBLIC REPOSITORIES</text>
+<rect x="24" y="46" width="372" height="88" fill="none" stroke="#655154"/><text x="39" y="83" font-size="30" font-weight="bold" fill="#ddd7ce">23</text><text x="39" y="115" font-size="14" fill="#b7aaa5">PUBLIC REPOSITORIES</text>
 <rect x="410" y="46" width="372" height="88" fill="none" stroke="#655154"/><text x="425" y="83" font-size="30" font-weight="bold" fill="#ddd7ce">4</text><text x="425" y="115" font-size="14" fill="#b7aaa5">FOLLOWERS</text>
 <rect x="796" y="46" width="372" height="88" fill="none" stroke="#655154"/><text x="811" y="83" font-size="30" font-weight="bold" fill="#ddd7ce">1</text><text x="811" y="115" font-size="14" fill="#b7aaa5">FOLLOWING</text>
 </g></svg>
